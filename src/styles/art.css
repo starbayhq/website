@@ -1,0 +1,66 @@
+/* Morning and the last minutes before sunrise. Both ends meet the page. */
+:root {
+  --art-page: light-dark(color-mix(in oklab, #80c1b2 18%, #fff8e9), #334c40);
+  --art-star: light-dark(transparent, #e2dac1);
+
+  /* The sky cools away from the water. */
+  --art-air: light-dark(color-mix(in oklab, #fff8e9 90%, #ffab73), color-mix(in oklab, #1e282b 79%, #316397));
+  --art-haze: light-dark(color-mix(in oklab, #fff8e9 76%, #e7a0af), color-mix(in oklab, #2b383b 78%, #8fb4df));
+  --art-rose: light-dark(color-mix(in oklab, #fff8e9 54%, #fb948e), color-mix(in oklab, #316397 60%, #e7a0af));
+  --art-peach: light-dark(color-mix(in oklab, #fff1d8 46%, #ffab73), color-mix(in oklab, #a43c5b 20%, #e7a0af));
+  --art-light: light-dark(color-mix(in oklab, #fff1d8 65%, #e6bf7c), #ffab73);
+  --art-shaft: light-dark(color-mix(in oklab, #fff1d8 54%, #fb948e), color-mix(in oklab, #e7a0af 81%, #316397));
+  --art-ray: light-dark(color-mix(in oklab, #fff1d8 65%, #ffab73), color-mix(in oklab, #fb948e 55%, #ffab73));
+  --art-cloud: light-dark(color-mix(in oklab, #e7a0af 75%, #8fb4df), color-mix(in oklab, #2b383b 85%, #8fb4df));
+  --art-blush: light-dark(color-mix(in oklab, #fb948e 78%, #e7a0af), #e7a0af);
+  --art-sun: light-dark(color-mix(in oklab, color-mix(in hsl, #fb948e 54%, #9f4800) 72%, #f39c5d), transparent);
+  --art-dawn: light-dark(transparent, #fff1d8);
+
+  /* Distance and the sun on the ridges */
+  --art-far: light-dark(color-mix(in oklab, #8fb4df 49%, #e7a0af), color-mix(in oklab, #316397 65%, #e7a0af));
+  --art-slope: light-dark(color-mix(in oklab, #8ea399 70%, #8fb4df), color-mix(in oklab, #2b383b 58%, #8fb4df));
+  --art-mist: light-dark(color-mix(in oklab, #e2dac1 65%, #80c1b2), color-mix(in oklab, #8fb4df 63%, #e7a0af));
+  --art-ridge: light-dark(color-mix(in oklab, #166c60 60%, #e2dac1), color-mix(in oklab, #2b383b 75%, #8fb4df));
+  --art-trees: light-dark(color-mix(in oklab, #166c60 89%, #8fb4df), color-mix(in oklab, #1e282b 70%, #316397));
+  --art-pine: light-dark(color-mix(in oklab, #166c60 62%, #11181a), color-mix(in oklab, #172023 75%, #316397));
+  --art-wood: light-dark(color-mix(in oklab, #166c60 29%, #11181a), #11181a);
+  --art-moss: light-dark(color-mix(in oklab, #a7c489 66%, #166c60), color-mix(in oklab, #80c1b2 33%, #172023));
+  --art-rim: light-dark(#e6bf7c, color-mix(in oklab, #ffab73 64%, #50645e));
+
+  /* Water */
+  --art-trough: light-dark(color-mix(in oklab, #166c60 78%, #316397), color-mix(in oklab, #172023 88%, #316397));
+  --art-deep: light-dark(color-mix(in oklab, #166c60 74%, #80c1b2), color-mix(in oklab, #1e282b 48%, #316397));
+  --art-sea: light-dark(color-mix(in oklab, #80c1b2 88%, #166c60), color-mix(in oklab, #316397 49%, #536961));
+  --art-shoal: light-dark(color-mix(in oklab, #80c1b2 68%, #fff1d8), color-mix(in oklab, #536961 55%, #8fb4df));
+  --art-swell: light-dark(color-mix(in oklab, #80c1b2 75%, #166c60), color-mix(in oklab, #316397 37%, #2b383b));
+  --art-apricot: light-dark(#ffab73, #fb948e);
+  --art-gold: light-dark(color-mix(in oklab, #e6bf7c 73%, #fff1d8), #ffab73);
+  --art-foam: light-dark(#fff8e9, color-mix(in oklab, #fff1d8 74%, #ffab73));
+
+  /* Stone, wood and glass */
+  --art-rock: light-dark(color-mix(in oklab, #50645e 65%, #316397), color-mix(in oklab, #2b383b 79%, #316397));
+  --art-face: light-dark(color-mix(in oklab, #8ea399 70%, #e6bf7c), color-mix(in oklab, #536961 58%, #316397));
+  --art-shadow: light-dark(color-mix(in oklab, #1e282b 58%, #166c60), color-mix(in oklab, #11181a 86%, #316397));
+  --art-ink: light-dark(#11181a, #11181a);
+  --art-walnut: light-dark(color-mix(in oklab, #a4420a 46%, #1e282b), color-mix(in oklab, #1e282b 88%, #a4420a));
+  --art-cedar: light-dark(color-mix(in oklab, #a4420a 70%, #ffab73), color-mix(in oklab, #a4420a 46%, #1e282b));
+  --art-board: light-dark(color-mix(in oklab, #f39c5d 89%, #805b08), color-mix(in oklab, #a4420a 74%, #ffab73));
+  --art-window: light-dark(#e6bf7c, #ffab73);
+  --art-lamp: light-dark(#fff1d8, color-mix(in oklab, #fff1d8 68%, #e6bf7c));
+  --art-screen: light-dark(color-mix(in oklab, #166c60 58%, #11181a), color-mix(in oklab, #166c60 49%, #11181a));
+  --art-glass: light-dark(#80c1b2, #ffab73);
+
+  /* Lamplight on the timber, the porch and the water */
+  --art-amber: light-dark(#ffab73, color-mix(in oklab, #ffab73 84%, #f39c5d));
+  --art-plaster: light-dark(color-mix(in oklab, #fff1d8 47%, #ffab73), color-mix(in oklab, #fff1d8 34%, #ffab73));
+  --art-honey: light-dark(color-mix(in oklab, #fff1d8 72%, #ffab73), color-mix(in oklab, #fff1d8 60%, #ffab73));
+  --art-oak: light-dark(color-mix(in oklab, #a4420a 47%, #11181a), color-mix(in oklab, #a4420a 54%, #11181a));
+  --art-spill: light-dark(transparent, #ffab73);
+  --art-reflected: light-dark(transparent, #f39c5d82);
+
+  /* The two craft */
+  --art-hull: light-dark(#166c60, color-mix(in oklab, #80c1b2 46%, #316397));
+  --art-keel: light-dark(color-mix(in oklab, #166c60 43%, #11181a), #172023);
+  --art-metal: light-dark(#fff8e9, #e2dac1);
+  --art-trim: light-dark(#a4420a, #f39c5d);
+}

@@ -1,0 +1,30 @@
+---
+import ThemeSwitch from './ThemeSwitch.astro';
+import { site } from '../data/site';
+---
+<header class="wrap">
+  <a class="home" href="/">
+    {['', '-dark'].map(half => <img class={half ? 'for-dark' : 'for-light'}
+      src={`/brand/logo-with-name${half}.svg`} alt="Starbay" width="126" height="44" />)}
+  </a>
+  <a class="github" href={site.github}>GitHub</a>
+  <ThemeSwitch />
+</header>
+<style>
+  header { position: relative; z-index: 1; display: flex; align-items: center; min-height: 5rem; }
+  .home { display: flex; margin-inline-end: auto; }
+  .github {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--control);
+    padding-inline: 0.75rem;
+    color: var(--starbay-text);
+    font: 500 1rem/1.5 var(--interface);
+    text-decoration: none;
+  }
+  .github:hover { color: var(--starbay-accent); }
+  @media (width >= 48rem) {
+    header { min-height: 6rem; }
+    .home img { width: auto; height: 3.5rem; }
+  }
+</style>

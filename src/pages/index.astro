@@ -1,0 +1,45 @@
+---
+import Page from '../layouts/Page.astro';
+import Scene from '../components/Scene.astro';
+import Projects from '../components/Projects.astro';
+import { site } from '../data/site';
+import bay from '../assets/art/bay.svg?raw';
+---
+<Page night>
+  <main id="main">
+    <section class="hero">
+      <Scene drawing={bay} />
+      <div class="wrap">
+        <h1>{site.tagline[0]} <br />{site.tagline[1]}</h1>
+        <p>Starbay is a family of independent, <span class="whole">open-source</span> projects by <a class="whole" href={site.maker.website}>{site.maker.name}</a> for personal computing, developer productivity and AI. Each one is useful on its own.</p>
+      </div>
+    </section>
+    <Projects />
+  </main>
+</Page>
+<style>
+  /* The drawing is 5600 by 1000 units. Its middle, x = 2000, stands in the middle of the window. */
+  .hero {
+    --height: clamp(25rem, 112vw, 36rem);
+    --subject: 50%;
+    position: relative;
+    margin-block-start: -5rem;
+    padding-block: 6.5rem calc(var(--height) * 0.66);
+    overflow: clip;
+    text-align: center;
+  }
+  .wrap { position: relative; }
+  h1 { font-size: clamp(2.5rem, 12.5vw, 4.5rem); line-height: 1; letter-spacing: -0.03em; }
+  p { max-width: 35rem; margin: 1.25rem auto 0; font-size: 1.125rem; line-height: 1.55; }
+  .whole { white-space: nowrap; }
+  @media (width >= 48rem) {
+    .hero {
+      /* The second part keeps the drawing wider than the largest screens. */
+      --height: max(25vw, clamp(38rem, 92svh, 58rem));
+      margin-block-start: -6rem;
+      padding-block: calc(6rem + clamp(1rem, 5svh, 4rem)) calc(var(--height) * 0.58);
+    }
+    h1 { font-size: clamp(4rem, 6.6vw, 5.75rem); }
+    p { font-size: 1.25rem; }
+  }
+</style>

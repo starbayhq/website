@@ -1,0 +1,14 @@
+---
+import Page from '../layouts/Page.astro';
+---
+<Page title="Page not found · Starbay" description="This address has no page. Return to the homepage." noindex>
+  <main id="main" class="wrap">
+    <h1>This page doesn’t exist</h1>
+    <p>The address may have a typo. The <a href="/">homepage</a> links to every project.</p>
+  </main>
+</Page>
+<style>
+  main { min-height: 60svh; padding-block: 3rem 6rem; }
+  h1 { font-size: clamp(2.25rem, 7vw, 3.5rem); line-height: 1.08; }
+  p { margin-block-start: 1rem; }
+</style>

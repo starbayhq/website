@@ -1,0 +1,37 @@
+/* Starbay's reading voice: Literata for text, Fraunces for headings, Instrument Sans for controls. */
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+:root {
+  --display: var(--font-fraunces);
+  --reading: var(--font-literata);
+  --interface: var(--font-instrument-sans);
+  --gutter: 1rem;
+  --control: 2.75rem;
+  --line: 1px solid var(--starbay-border);
+}
+@media (width >= 40rem) { :root { --gutter: 2rem; } }
+
+*, ::before, ::after { box-sizing: border-box; }
+html { background: var(--starbay-background); color: var(--starbay-text); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; font: 1.0625rem/1.65 var(--reading); overflow-wrap: break-word; }
+h1, h2 { margin: 0; color: var(--starbay-heading); font-family: var(--display); font-weight: 560; letter-spacing: -0.03em; text-wrap: balance; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--starbay-sea); text-decoration: underline dashed 1px; text-underline-offset: 4px; }
+a:hover { color: var(--starbay-accent) !important; }
+img, svg { max-width: 100%; }
+::selection { background: var(--starbay-selection); color: var(--starbay-selection-text); }
+:focus-visible { outline: 2px solid var(--starbay-accent); outline-offset: 4px; border-radius: 4px; }
+@media (prefers-reduced-motion: no-preference) { a, button { transition: color 120ms; } }
+
+.wrap { width: min(100% - 2 * var(--gutter), 62rem); margin-inline: auto; }
+.visually-hidden, .skip-link:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip-link:focus { position: fixed; z-index: 2; inset: 0.5rem auto auto 0.5rem; padding: 0.5rem 1rem; border: var(--line); border-radius: 4px; background: var(--starbay-raised); font: 600 0.875rem/1.5 var(--interface); }
+
+/* The logos and the switch each have a light and a dark version. */
+.for-dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .for-dark { display: inline; }
+  :root:not([data-theme]) .for-light { display: none; }
+}
+:root[data-theme='dark'] .for-dark { display: inline; }
+:root[data-theme='dark'] .for-light { display: none; }
