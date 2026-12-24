@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img">
+  <title>Starbay</title>
+  <desc>A large sun low over a bay, between a long low shore and a taller headland.</desc>
+  <style>.shape{fill:#11181a}.light{fill:#e1662d}.edge{fill:#d66382}.facet{fill:#23665c}.lamp{fill:#e1662d}.core{fill:none}@media (prefers-color-scheme:dark){.shape{fill:#fff1d8}.light{fill:#ffab73}.edge{fill:#e7a0af}.facet{fill:#80c1b2}.lamp{fill:#ffab73}.core{fill:#fff1d8}}</style>
+  <path class="light" d="M6 36A30 30 0 0 1 66 36L42 42H6Z"/>
+  <path class="shape" d="M90 18L78 30 72 42 48 48 90 54ZM6 48L78 66 30 72 6 66Z"/>
+  <path class="light" d="M18 78H78L48 90Z"/>
+</svg>
