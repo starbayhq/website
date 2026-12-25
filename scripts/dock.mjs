@@ -2,7 +2,7 @@
 // Copy the drawings of the dock from Logbook's website. The one change is the land closest to us,
 // which is the last shape in each file: here it has the color of Deck's sky, the next place.
 //
-//   pnpm dock ../logbook-website   the folder of that website
+//   pnpm dock ../logbook/website   the folder of that website
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
