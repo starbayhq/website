@@ -1,4 +1,5 @@
 // On the quay, looking into the sunrise.
+import { readFileSync } from 'node:fs';
 import { boxes, path, place } from './coast.mjs';
 
 export const satellite = place(
@@ -55,6 +56,11 @@ export const ship = place(
   boxes('metal', [10, -112, 5, 3], [19, -112, 5, 3])
 );
 
+// The distant monitor uses the same sunrise as the close-up of Deck at the foot of the page.
+const deck = readFileSync('src/assets/art/deck.svg', 'utf8');
+const sunrise = deck.match(/<g id="terminal-sunrise"[^>]*>(?:\s*<path [^>]*\/>)+\s*<\/g>/)?.[0];
+if (!sunrise) throw new Error('Missing terminal sunrise in deck.svg. Copy the latest cabin drawing from Deck.');
+
 // Deck’s room and porch chair share a scale. The sill sits above the boards.
 const room = place(
   'translate(-2 -12) scale(.22) translate(-1396 -880)',
@@ -93,9 +99,8 @@ const room = place(
   // Monitor and stand.
   path('ink', 'M1305 618L1311 612H1474L1480 618V701L1474 706H1403V725L1440 731V737H1336V731L1381 725V706H1311L1305 701Z'),
   boxes('screen', [1312, 619, 161, 80]),
-  // The rocket, its band and three marks.
-  path('shoal', 'M1326 690L1335 660V646L1345 626L1355 646V660L1365 690L1353 680H1338ZM1339 656H1351V645H1339Z'),
-  boxes('amber', [1336, 663, 20, 6], [1380, 630, 57, 6]),
+  place('translate(1305 612) scale(.88)', sunrise),
+  boxes('amber', [1380, 630, 57, 6]),
   boxes('shoal', [1380, 647, 44, 5], [1380, 663, 31, 5]),
   // Mug and throttle.
   path('screen', 'M1248 715H1278V743L1273 748H1253L1248 742H1238V723H1248ZM1248 728H1243V737H1248Z'),

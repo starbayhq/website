@@ -37,7 +37,7 @@ Open the [homepage](http://localhost:4321/). Changes appear as you save.
 | `pnpm check:dist` | Checks the built files. With `--online` it also opens every link |
 | `pnpm test` | Tests the built site in a browser. Run `pnpm exec playwright install chromium` once before |
 | `pnpm shoot` | Takes pictures of the built page in light and dark, on a desktop and on a phone |
-| `pnpm draw` | Draws the bay in `src/assets/art/` again |
+| `pnpm draw` | Redraws the bay in `src/assets/art/`, including the sunrise on the cabin monitor from `deck.svg` |
 
 ## Where things are
 
