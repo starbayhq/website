@@ -23,10 +23,17 @@ Change these at their source and copy them again.
 
 ## Commit messages
 
-Use `type(website): summary` for commits in this standalone website repository. The standard format outside website work is `type: summary`. Use a lowercase type, a colon and one space. Start the summary with a lowercase imperative verb. Keep it short and specific, preserve names like Starbay and README, and omit the final period.
+Write every commit as `type(scope): summary`.
 
-Choose the type that best describes the main change. Use `feat` for features, `fix` for bug fixes, `docs` for documentation, `test` for tests, `perf` for performance, `refactor` for restructuring and `chore` for maintenance. If the reason needs explaining, leave a blank line and add a short body.
+- **Type:** `feat`, `fix`, `docs`, `test`, `perf`, `refactor` or `chore`, for the main purpose of the change.
+- **Scope:** the subject the change is about, in lowercase and usually one word. Common ones here are `pages`, `components`, `content`, `scenes`, `styles`, `brand`, `scripts`, `deploy` and `deps`. Reuse one before adding another. Don’t use file names or issue numbers.
+- Leave the scope out only when the change covers the whole repo or no single subject fits.
+- **Summary:** start with a lowercase imperative verb, such as `add`, `record` or `remove`. Be specific and concise. Keep the case of names and acronyms, and don’t end with a period.
+- When the reason isn’t obvious, explain it in a body after a blank line.
 
-- `feat(website): add Deck to the Starbay homepage`
-- `fix(website): keep the dock visible on small screens`
-- `docs(website): explain how to preview the site locally`
+Examples:
+
+- `feat(scenes): show Deck’s terminal sunrise in both cabins`
+- `fix(components): keep the theme switch visible on small screens`
+- `docs(scripts): point the dock example to Logbook’s website folder`
+- `chore(brand): copy the new Starbay logo and icons`
