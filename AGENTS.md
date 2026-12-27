@@ -20,3 +20,13 @@ Change these at their source and copy them again.
 - **The drawings of Pilot and Outpost** come from their websites: `src/assets/art/bay.svg` there is `pilot.svg` here, and `src/assets/art/scene.svg` is `outpost.svg`. Their colors are in `src/styles/places.css`.
 - **The drawings of Logbook** come from its website. Run `pnpm dock` with the folder of that website. It copies them and gives the ground the color of Deck’s sky. If their own sky has a new color, change it in `src/styles/places.css`, twice.
 - **The drawings of Deck** come from its website: `src/assets/art/cabin-dawn.svg` there is `deck.svg` here, and `cabin-dawn-phone.svg` is `deck-phone.svg`.
+
+## Commit messages
+
+Use `type(website): summary` for commits in this standalone website repository. The standard format outside website work is `type: summary`. Use a lowercase type, a colon and one space. Start the summary with a lowercase imperative verb. Keep it short and specific, preserve names like Starbay and README, and omit the final period.
+
+Choose the type that best describes the main change. Use `feat` for features, `fix` for bug fixes, `docs` for documentation, `test` for tests, `perf` for performance, `refactor` for restructuring and `chore` for maintenance. If the reason needs explaining, leave a blank line and add a short body.
+
+- `feat(website): add Deck to the Starbay homepage`
+- `fix(website): keep the dock visible on small screens`
+- `docs(website): explain how to preview the site locally`
