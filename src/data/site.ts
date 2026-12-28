@@ -4,7 +4,7 @@ export const site = {
   tagline: ['Build your starship.', 'Call it home.'],
   title: 'Starbay · Build your starship. Call it home.',
   description:
-    'Open-source projects by Arpit Jalan that make your computer your own: the AI agent Pilot, Outpost for servers, Logbook for notes and Deck for desktops.',
+    'Open-source projects by Arpit Jalan that make your computer your own: the AI agent Pilot, Logbook for notes, Outpost for servers and Deck for desktops.',
   github: 'https://github.com/starbayhq',
   repository: 'https://github.com/starbayhq/website',
   maker: { name: 'Arpit Jalan', website: 'https://www.arpitjalan.com/', github: 'https://github.com/arpitjalan', x: '@arpitjalan' },
@@ -12,7 +12,7 @@ export const site = {
 } as const;
 
 export interface Project {
-  id: 'pilot' | 'outpost' | 'logbook' | 'deck';
+  id: 'pilot' | 'logbook' | 'outpost' | 'deck';
   name: string;
   tagline: string;
   description: string;
@@ -35,15 +35,6 @@ export const projects: Project[] = [
     repository: 'https://github.com/starbayhq/pilot'
   },
   {
-    id: 'outpost',
-    name: 'Outpost',
-    tagline: 'Your server. Always on.',
-    description: 'Sets up and maintains your own always-on development server. You approve each plan before it changes anything.',
-    what: 'Your always-on server',
-    website: 'https://outpost.starbayhq.com',
-    repository: 'https://github.com/starbayhq/outpost'
-  },
-  {
     id: 'logbook',
     name: 'Logbook',
     tagline: 'Your notebook. Always at hand.',
@@ -51,6 +42,15 @@ export const projects: Project[] = [
     what: 'Your notebook',
     website: 'https://logbook.starbayhq.com',
     repository: 'https://github.com/starbayhq/logbook'
+  },
+  {
+    id: 'outpost',
+    name: 'Outpost',
+    tagline: 'Your server. Always on.',
+    description: 'Sets up and maintains your own always-on development server. You approve each plan before it changes anything.',
+    what: 'Your always-on server',
+    website: 'https://outpost.starbayhq.com',
+    repository: 'https://github.com/starbayhq/outpost'
   },
   {
     id: 'deck',

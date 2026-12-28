@@ -4,9 +4,13 @@
  * below it, so the ground of one place is the sky of the next. The drawings of Logbook and Deck have
  * their colors in them.
  */
-[data-place='logbook'] {
-  --art-sky: light-dark(#fff8e9, #392939); /* src/data/sky.json in Logbook's website */
+:root {
+  --logbook-sky: light-dark(#fff8e9, #392939); /* src/data/sky.json in Logbook's website */
+  --deck-sky: #11181a;
 }
+
+[data-place='logbook'] { --art-sky: var(--logbook-sky); }
+[data-place='deck'] { --art-sky: var(--deck-sky); }
 
 [data-place='pilot'] {
   /* Sky and sun */
@@ -35,7 +39,7 @@
   --art-ridge: light-dark(color-mix(in oklab, #23665c 62%, #f4ebd7), #486356);
   --art-ridge-near: light-dark(color-mix(in oklab, #23665c 84%, #f4ebd7), color-mix(in oklab, #2b383b 62%, #486356));
   --art-land: light-dark(color-mix(in oklab, #23665c 80%, #f4ebd7), #2b383b);
-  --art-near: light-dark(#30504c, #11191b);
+  --art-near: var(--logbook-sky);
   /* The last land of all, under the footer, is dark in both themes. */
   --art-ground: light-dark(color-mix(in oklab, #23665c 34%, #11181a), #11181a);
   --art-lit: light-dark(#e6bf7c, #a7c489);
@@ -67,10 +71,10 @@
 }
 
 [data-place='outpost'] {
-  --art-page: light-dark(#fff8e9, #392939); /* Logbook's sky */
+  --art-page: var(--deck-sky);
 
   /* Sky, dust and the sun with its rings. At night the sun is gone. */
-  --art-sky: light-dark(#30504c, #11191b);
+  --art-sky: light-dark(#30504c, #11191b); /* Also used by scripts/dock.mjs. */
   --art-dust: light-dark(#5f5649, #141d20);
   --art-dust-low: light-dark(#75614e, #172124);
   --art-halo-1: light-dark(#3e605a, transparent);

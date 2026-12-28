@@ -1,8 +1,6 @@
 ---
 /**
- * The four products, each in its own place. The page is one trip: Pilot leaves the bay, Outpost is
- * the base on Mars, Logbook is on the dock when you are back in the bay, and Deck is the desk at
- * home, at night.
+ * Pilot launches from the bay. Logbook is on the dock, Outpost is on Mars and Deck is at home at night.
  */
 import Scene from './Scene.astro';
 import { projects } from '../data/site';
@@ -74,7 +72,6 @@ const pictures = {
 
   /* These drawings are as wide as the window. Their sky is one flat color, so the place can be taller. */
   li:has(picture) { padding-block-end: 91%; }
-  [data-place='deck'] { background: #11181a; }
   .picture { position: absolute; inset: auto 0 0; }
   .picture img { display: block; width: 100%; height: auto; }
 

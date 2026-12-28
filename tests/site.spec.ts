@@ -68,11 +68,13 @@ async function strangers(page: Page, parts: { x: number; y: number; width: numbe
   }, { parts, picture });
 }
 
-test('links to Pilot, Outpost, Logbook and Deck in this order', async ({ page }) => {
+test('links to Pilot, Logbook, Outpost and Deck in this order', async ({ page }) => {
   await open(page);
   await expect(page).toHaveTitle(site.title);
   await expect(page.locator('h1')).toHaveText(site.tagline.join(' '));
-  await expect(page.locator('main h2')).toHaveText(['Starbay Pilot', 'Starbay Outpost', 'Starbay Logbook', 'Starbay Deck']);
+  const order = ['Pilot', 'Logbook', 'Outpost', 'Deck'];
+  await expect(page.locator('main h2')).toHaveText(order.map(name => `Starbay ${name}`));
+  await expect(page.locator('footer .fleet strong')).toHaveText(['Starbay', ...order]);
   for (const project of projects) {
     const row = page.locator('main li').filter({ has: page.getByRole('heading', { name: project.name }) });
     await expect(row).toContainText(project.tagline);

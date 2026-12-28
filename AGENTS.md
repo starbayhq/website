@@ -1,6 +1,6 @@
 # For coding agents
 
-This repository is the website of Starbay: one simple page that links to Pilot, Outpost, Logbook and Deck. [README.md](README.md) has the commands.
+This repository is the website of Starbay: one simple page that links to Pilot, Logbook, Outpost and Deck. [README.md](README.md) has the commands.
 
 - **Keep it simple.** The products have their own websites and documentation. Don’t add pages, sections or interactive parts unless the owner asks.
 - **Link only to what is up.** Names, words and links are in `src/data/site.ts`.
@@ -18,7 +18,7 @@ Change these at their source and copy them again.
 
 - **The logos, icons, fonts and `src/styles/colors.css`** are copies of Starbay’s branding files. `pnpm check:brand` compares them if that folder is beside this one, or in `BRANDING_DIR`.
 - **The drawings of Pilot and Outpost** come from their websites: `src/assets/art/bay.svg` there is `pilot.svg` here, and `src/assets/art/scene.svg` is `outpost.svg`. Their colors are in `src/styles/places.css`.
-- **The drawings of Logbook** come from its website. Run `pnpm dock` with the folder of that website. It copies them and gives the ground the color of Deck’s sky. If their own sky has a new color, change it in `src/styles/places.css`, twice.
+- **The drawings of Logbook** come from its website. Run `pnpm dock` with the folder of that website. It copies them and gives the ground the color of Outpost’s sky. If Logbook’s sky changes, update `--logbook-sky` in `src/styles/places.css`.
 - **The drawings of Deck** come from its website: `src/assets/art/cabin-dawn.svg` there is `deck.svg` here, and `cabin-dawn-phone.svg` is `deck-phone.svg`.
 
 ## Commit messages

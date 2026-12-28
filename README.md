@@ -13,10 +13,10 @@
   <a href="https://github.com/starbayhq">All projects</a>
 </p>
 
-This repository builds the homepage of **Starbay**, a home for independent, open-source projects for personal computing, developer productivity and AI. It is one page that links to Pilot, Outpost, Logbook and Deck.
+This repository builds the homepage of **Starbay**, a home for independent, open-source projects for personal computing, developer productivity and AI. It is one page that links to Pilot, Logbook, Outpost and Deck.
 [Astro](https://astro.build) generates the static pages. The only script is the theme switch. The live site uses [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/) to count visits and measure page speed.
 
-The page is one trip: the bay in the morning, Pilot’s launch, Outpost’s base on Mars, Logbook on the dock when you are back in the bay, and Deck at home at night. The ground of each place has the color of the sky below it.
+The page opens on the bay in the morning. Pilot launches over the water. Logbook is on the dock, Outpost is on Mars and Deck is at home at night. The ground of each place has the color of the sky below it.
 
 ## Run locally
 
